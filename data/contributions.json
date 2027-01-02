@@ -1,17 +1,17 @@
 {
   "user": "methooficial",
-  "generated_at": "2027-01-01T14:57:09+00:00",
+  "generated_at": "2027-01-02T13:43:59+00:00",
   "range": {
     "from": "2025-12-28",
-    "to": "2027-01-01"
+    "to": "2027-01-02"
   },
-  "total": 597,
-  "active_days": 199,
+  "total": 598,
+  "active_days": 200,
   "best_day": {
     "date": "2026-11-17",
     "count": 26
   },
-  "current_streak": 30,
+  "current_streak": 31,
   "longest_streak": 109,
   "monthly": {
     "2025-12": 0,
@@ -27,7 +27,7 @@
     "2026-10": 70,
     "2026-11": 96,
     "2026-12": 89,
-    "2027-01": 0
+    "2027-01": 1
   },
   "days": [
     {
@@ -1877,6 +1877,11 @@
     },
     {
       "date": "2027-01-01",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2027-01-02",
       "level": 0,
       "count": 0
     }
